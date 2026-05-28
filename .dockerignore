@@ -1,0 +1,10 @@
+.git
+.agents
+.codex
+build
+champ_ws
+devel
+logs
+*.bag
+*.pyc
+__pycache__
